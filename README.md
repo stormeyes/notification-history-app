@@ -67,6 +67,32 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 - 当前代码不会把通知内容上传到远程服务器
 - 清空历史只会删除本地数据库中的记录
 
+## GitHub Actions Release
+
+仓库内置了一个 GitHub Actions 工作流：
+
+- 当你在 GitHub 上发布一个 Release 时，会自动构建 APK
+- 构建出的 APK 会自动上传到该 Release，供直接下载
+- 同一次构建也会把 APK 作为 workflow artifact 保留 14 天
+
+默认行为：
+
+- 如果没有配置签名 secrets，工作流会构建 `debug APK`
+- 如果配置了签名 secrets，工作流会构建 `release APK`
+
+可选的仓库 secrets：
+
+- `ANDROID_KEYSTORE_BASE64`
+- `ANDROID_KEYSTORE_PASSWORD`
+- `ANDROID_KEY_ALIAS`
+- `ANDROID_KEY_PASSWORD`
+
+`ANDROID_KEYSTORE_BASE64` 需要是 keystore 文件的 Base64 文本，例如：
+
+```bash
+base64 -i your-release-key.jks | pbcopy
+```
+
 ## Notes
 
 - 某些 Android ROM 会限制后台监听或安装流程，测试时可能需要手动确认授权
