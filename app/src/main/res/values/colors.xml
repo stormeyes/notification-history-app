@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="seed_primary">#2F5D50</color>
+    <color name="seed_on_primary">#FFFFFF</color>
+    <color name="seed_primary_container">#C7EBDD</color>
+    <color name="seed_on_primary_container">#0A1F18</color>
+    <color name="seed_secondary">#FF6B3D</color>
+    <color name="seed_on_secondary">#FFFFFF</color>
+    <color name="seed_background">#FFFDF8</color>
+    <color name="seed_on_background">#1D1B17</color>
+    <color name="seed_surface">#FFFDF8</color>
+    <color name="seed_on_surface">#1D1B17</color>
+
+    <color name="status_neutral_bg">#E7EBE9</color>
+    <color name="status_active_bg">#D8F1E5</color>
+    <color name="status_active_fg">#18583B</color>
+    <color name="status_removed_bg">#FFE7D4</color>
+    <color name="status_removed_fg">#9C4F1D</color>
+    <color name="launcher_background">#F7D4B9</color>
+</resources>
