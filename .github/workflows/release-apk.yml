@@ -74,7 +74,7 @@ jobs:
           fi
 
       - name: Build APK
-        run: ./gradlew ${{ steps.variant.outputs.gradle_task }}
+        run: ./gradlew -Dorg.gradle.java.home="$JAVA_HOME" ${{ steps.variant.outputs.gradle_task }}
 
       - name: Resolve release metadata
         id: meta
